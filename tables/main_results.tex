@@ -1,0 +1,14 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Default setting ($N{=}50$, 40 task instances on 20 test layouts never used for design). Cost $=0.5\bar T/T_{\mathrm{ref}}+0.5\bar E/E_{\mathrm{ref}}$ (lower is better). Per-instance rows optimise each test instance with full knowledge and are references, not deployable policies.}
+\begin{tabular}{lcccc}\toprule
+Method & Seeds & Latency (ms) & Energy (mJ) & Cost\\\midrule
+Random & 5 & 45348 & 4422 & 2.296 $\pm$ 0.642 \\
+Local-only & 5 & 3502 & 3502 & 0.883 $\pm$ 0.000 \\
+Edge-only & 5 & 48759 & 9278 & 3.479 $\pm$ 0.000 \\
+Cloud-only & 5 & 46543 & 9278 & 3.415 $\pm$ 0.000 \\
+Best-fixed action & 5 & 7004 & 875 & 0.398 $\pm$ 0.000 \\
+Plain DQN (RL from scratch) & 5 & 9690 & 1286 & 0.567 $\pm$ 0.184 \\
+GA (per-instance) & 5 & 4477 & 566 & 0.256 $\pm$ 0.002 \\
+Optimiser (coord. descent, per-instance) & 1 & 3064 & 290 & 0.153 $\pm$ 0.000 \\
+Teacher-guided policy (proposed) & 5 & 5021 & 429 & 0.241 $\pm$ 0.055 \\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,12 @@
+\begin{table*}[t]\centering\footnotesize
+\caption{Sweeps (5 seeds; N=75 uses 40 demonstration instances, others 80--120). Cost is normalised per setting, so compare within a row. Reductions are relative to the best fixed action (positive = better); $p$: one-sample $t$-test against the deterministic best-fixed cost.}
+\begin{tabular}{lccccccc}\toprule
+Setting & Proposed cost & Best-fixed & GA (per-inst.) & Cost red. & Latency red. & Energy red. & $p$\\\midrule
+default & 0.241 $\pm$ 0.055 & 0.398 & 0.256 & +39\% & +28\% & +51\% & 0.0031 \\
+N=20 & 0.449 $\pm$ 0.191 & 0.773 & 0.262 & +42\% & +40\% & +44\% & 0.019 \\
+N=75 & 0.070 $\pm$ 0.003 & 0.111 & 0.128 & +36\% & +23\% & +50\% & 1.1e-05 \\
+Edge 5 GHz & 0.232 $\pm$ 0.052 & 0.381 & 0.265 & +39\% & +26\% & +51\% & 0.0032 \\
+Edge 40 GHz & 0.214 $\pm$ 0.016 & 0.400 & 0.253 & +47\% & +35\% & +59\% & 1.2e-05 \\
+B=0.5 MHz & 0.108 $\pm$ 0.012 & 0.117 & 0.150 & +8\% & -17\% & +31\% & 0.17 \\
+B=8 MHz & 0.338 $\pm$ 0.061 & 1.136 & 0.336 & +70\% & +76\% & +57\% & 8.3e-06 \\
+\bottomrule\end{tabular}\end{table*}

@@ -1,0 +1,2 @@
+algorithm,scenario,seed,latency_ms,energy_mj,cost
+"Optimiser (coord. descent, per-instance)",default,0,3001.4272877101116,279.69267538930393,0.14904703804433722

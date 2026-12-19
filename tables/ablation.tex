@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Component ablations (default setting, fresh test layouts, 5 seeds). $p$: Welch test vs.\ the full model. This protocol resamples demonstrations differently from Table~\ref{tab:x}, so compare only within this table.}
+\begin{tabular}{lcccc}\toprule
+Variant & Latency (ms) & Energy (mJ) & Cost & $p$\\\midrule
+Full (ens=3, mask, features) & 4632 & 379 & 0.218 $\pm$ 0.021 & -- \\
+No safety mask & 5494 & 425 & 0.253 $\pm$ 0.011 & 0.017 \\
+Single network & 4426 & 370 & 0.210 $\pm$ 0.018 & 0.55 \\
+No engineered features & 4630 & 377 & 0.218 $\pm$ 0.027 & 0.98 \\
+20 demo instances & 5109 & 417 & 0.240 $\pm$ 0.026 & 0.18 \\
+40 demo instances & 5072 & 435 & 0.243 $\pm$ 0.061 & 0.42 \\
+\bottomrule\end{tabular}\end{table}
